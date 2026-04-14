@@ -63,9 +63,10 @@ body {
 .seal-inner {
   font-size: 14px;
   letter-spacing: 2px;
-  width: 130%;
-  height: 130%;
-  object-fit: contain;  /* or "cover" depending on look */
+  width: 125%;
+  height: 125%;
+  object-fit: cover;  /* or "cover" depending on look */
+  position: relative;
   }
 
 /* TITLE */
