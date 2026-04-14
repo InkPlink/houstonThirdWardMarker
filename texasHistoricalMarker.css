@@ -1,0 +1,115 @@
+body {
+  margin: 0;
+
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;  /* ⬅️ IMPORTANT CHANGE */
+
+  background-image: url("3rdward.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+
+  overflow-x: hidden;
+}
+
+/* keeps everything stable */
+.marker-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+/* SIGN (locked in place) */
+.marker {
+  width: 420px;
+  padding: 20px 25px 30px;
+  background: #2f2f2f;
+  color: #e6e6e6;
+
+  border-radius: 220px 220px 20px 20px;
+  border: 10px solid #d9d9d9;
+  box-shadow:
+    inset 0 0 0 4px #444,
+    inset 0 0 15px rgba(0,0,0,0.8),
+    0 10px 25px rgba(0,0,0,0.6);
+
+  text-align: center;
+  font-family: "Goliad", serif;
+
+  position: relative;
+  z-index: 2;
+}
+
+/* TEXAS SEAL */
+.seal {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  border: 6px solid #d9d9d9;
+  margin: -60px auto 10px;
+  background: #2f2f2f;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  box-shadow: inset 0 0 10px rgba(0,0,0,0.8);
+}
+
+.seal-inner {
+  font-size: 14px;
+  letter-spacing: 2px;
+  width: 130%;
+  height: 130%;
+  object-fit: contain;  /* or "cover" depending on look */
+  }
+
+/* TITLE */
+.title {
+  font-size: 30px;
+  letter-spacing: 3px;
+  margin: 10px 0 15px;
+  text-transform: uppercase;
+  text-shadow: 1px 1px 1px #000;
+  font-weight: bold;
+}
+
+/* TEXT */
+.content {
+  font-size: 13px;
+  line-height: 1.4;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-shadow: 1px 1px 1px #000;
+}
+
+/* YEAR */
+.footer {
+  margin-top: 15px;
+  font-size: 10px;
+}
+
+/* POLE (now taller, no shifting) */
+.pole {
+  width: 60px;
+  height: 500px; /* ⬅️ make it bigger here */
+
+  background: #cfcfcf;
+  border-radius: 10px;
+
+  margin-top: -10px;
+
+  box-shadow: inset 0 0 10px rgba(0,0,0,0.5);
+
+  position: relative;
+  z-index: 1;
+}
+
+.marker-wrapper {
+  margin-top: 100px;
+}
